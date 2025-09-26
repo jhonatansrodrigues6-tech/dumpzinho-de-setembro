@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra receitas encantadoras com morangos, dicas exclusivas e inspiração culinária no BerryLove Delights">
+    <title>BerryLove Delights - Morangos com Amor</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+        }
+        .recipe-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .smooth-transition {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="heart" class="text-red-500"></i>
+                    <span class="font-bold text-xl text-red-500">BerryLove</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-red-500 font-medium">Início</a>
+                    <a href="receitas.html" class="hover:text-red-500 smooth-transition">Receitas</a>
+                    <a href="geleia.html" class="hover:text-red-500 smooth-transition">Geleia</a>
+<a href="dicas.html" class="hover:text-red-500 smooth-transition">Dicas</a>
+                    <a href="galeria.html" class="hover:text-red-500 smooth-transition">Galeria</a>
+                    <a href="contato.html" class="hover:text-red-500 smooth-transition">Contato</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-gray-500 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4 px-4">
+            <a href="index.html" class="block py-2 text-red-500 font-medium">Início</a>
+                    <a href="receitas.html" class="block py-2 hover:text-red-500 smooth-transition">Receitas</a>
+                    <a href="geleia.html" class="block py-2 hover:text-red-500 smooth-transition">Geleia</a>
+<a href="dicas.html" class="block py-2 hover:text-red-500 smooth-transition">Dicas</a>
+            <a href="galeria.html" class="block py-2 hover:text-red-500 smooth-transition">Galeria</a>
+            <a href="contato.html" class="block py-2 hover:text-red-500 smooth-transition">Contato</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient py-20 md:py-32 relative overflow-hidden">
+        <div id="vanta-bg" class="absolute inset-0"></div>
+        <div class="max-w-6xl mx-auto px-4 relative z-10">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Morangos com <span class="text-red-600">Amor</span></h1>
+                    <p class="text-xl text-white mb-8">Descubra receitas encantadoras, dicas exclusivas e toda a doçura que os morangos podem oferecer</p>
+                    <div class="flex space-x-4">
+                        <a href="receitas.html" class="bg-white text-red-500 px-6 py-3 rounded-full font-medium hover:bg-red-50 smooth-transition">Explorar Receitas</a>
+                        <a href="#featured" class="border-2 border-white text-white px-6 py-3 rounded-full font-medium hover:bg-white hover:text-red-500 smooth-transition">Destaques</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="http://static.photos/food/640x360/42" alt="Morangos frescos" class="rounded-xl shadow-xl w-full max-w-md border-4 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section id="featured" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Receitas em Destaque</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Recipe Card 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md recipe-card smooth-transition">
+                    <img src="http://static.photos/food/640x360/101" alt="Torta de Morango" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-red-100 text-red-600 text-xs px-2 py-1 rounded-full">Fácil</span>
+                            <span class="ml-2 text-gray-500 text-sm"><i data-feather="clock" class="inline mr-1 w-4 h-4"></i> 30 min</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Torta de Morango Cremosa</h3>
+                        <p class="text-gray-600 mb-4">Uma sobremesa clássica com camadas de creme e morangos frescos</p>
+                        <a href="#" class="text-red-500 font-medium hover:text-red-600 smooth-transition">Ver Receita →</a>
+                    </div>
+                </div>
+                
+                <!-- Recipe Card 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md recipe-card smooth-transition">
+                    <img src="http://static.photos/food/640x360/102" alt="Mousse de Morango" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-yellow-100 text-yellow-600 text-xs px-2 py-1 rounded-full">Médio</span>
+                            <span class="ml-2 text-gray-500 text-sm"><i data-feather="clock" class="inline mr-1 w-4 h-4"></i> 45 min</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Mousse de Morango Light</h3>
+                        <p class="text-gray-600 mb-4">Uma versão mais leve do clássico, perfeita para dias quentes</p>
+                        <a href="#" class="text-red-500 font-medium hover:text-red-600 smooth-transition">Ver Receita →</a>
+                    </div>
+                </div>
+                
+                <!-- Recipe Card 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md recipe-card smooth-transition">
+                    <img src="http://static.photos/food/640x360/103" alt="Salada com Morango" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-2">
+                            <span class="bg-green-100 text-green-600 text-xs px-2 py-1 rounded-full">Fácil</span>
+                            <span class="ml-2 text-gray-500 text-sm"><i data-feather="clock" class="inline mr-1 w-4 h-4"></i> 15 min</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Salada Primavera com Morango</h3>
+                        <p class="text-gray-600 mb-4">Combinação refrescante de folhas verdes, nozes e morangos</p>
+                        <a href="#" class="text-red-500 font-medium hover:text-red-600 smooth-transition">Ver Receita →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="receitas.html" class="inline-block bg-red-500 text-white px-8 py-3 rounded-full font-medium hover:bg-red-600 smooth-transition">Ver Todas as Receitas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Strawberries -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="http://static.photos/food/640x360/104" alt="Morangos frescos" class="rounded-xl shadow-md w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">Por Que Amar Morangos?</h2>
+                    <p class="text-gray-600 mb-6">Os morangos não são apenas deliciosos, mas também cheios de benefícios para a saúde. Rica em vitamina C, antioxidantes e fibras, essa fruta versátil pode ser usada em diversas preparações doces e salgadas.</p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-red-100 p-2 rounded-full mr-4">
+                                <i data-feather="heart" class="text-red-500 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Benefícios para o Coração</h4>
+                                <p class="text-gray-600">Ricos em antioxidantes que ajudam a reduzir o risco de doenças cardiovasculares</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-red-100 p-2 rounded-full mr-4">
+                                <i data-feather="shield" class="text-red-500 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Fortalecimento Imunológico</h4>
+                                <p class="text-gray-600">Uma xícara de morangos fornece mais vitamina C que uma laranja</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-red-100 p-2 rounded-full mr-4">
+                                <i data-feather="smile" class="text-red-500 w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Versatilidade Culinária</h4>
+                                <p class="text-gray-600">Doce, salgado, sucos, saladas, sobremesas - os morangos se adaptam a tudo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-red-50">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4 text-gray-800">Receba Novas Receitas no Seu Email</h2>
+            <p class="text-gray-600 mb-8">Inscreva-se para receber nossas receitas exclusivas, dicas de preparo e ofertas especiais diretamente na sua caixa de entrada</p>
+            
+            <form class="flex flex-col sm:flex-row max-w-md mx-auto sm:max-w-xl">
+                <input type="email" placeholder="Seu melhor email" class="flex-grow px-4 py-3 rounded-l-full sm:rounded-r-none rounded-r-full sm:rounded-l-full mb-2 sm:mb-0 focus:outline-none focus:ring-2 focus:ring-red-300">
+                <button type="submit" class="bg-red-500 text-white px-6 py-3 rounded-r-full sm:rounded-l-none rounded-l-full sm:rounded-r-full hover:bg-red-600 smooth-transition">Inscrever-se</button>
+            </form>
+            
+            <p class="text-sm text-gray-500 mt-4">Nós respeitamos sua privacidade. Nunca enviaremos spam.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i data-feather="heart" class="text-red-400 mr-2"></i>
+                        <span class="font-bold text-xl">BerryLove</span>
+                    </div>
+                    <p class="text-gray-400">Compartilhando o amor pelos morangos através de receitas deliciosas e dicas úteis.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Navegação</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white smooth-transition">Início</a></li>
+                        <li><a href="receitas.html" class="text-gray-400 hover:text-white smooth-transition">Receitas</a></li>
+                        <li><a href="dicas.html" class="text-gray-400 hover:text-white smooth-transition">Dicas</a></li>
+                        <li><a href="galeria.html" class="text-gray-400 hover:text-white smooth-transition">Galeria</a></li>
+                        <li><a href="contato.html" class="text-gray-400 hover:text-white smooth-transition">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Redes Sociais</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-700 p-2 rounded-full hover:bg-red-500 smooth-transition">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 p-2 rounded-full hover:bg-blue-500 smooth-transition">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 p-2 rounded-full hover:bg-red-500 smooth-transition">
+                            <i data-feather="youtube" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="bg-gray-700 p-2 rounded-full hover:bg-blue-400 smooth-transition">
+                            <i data-feather="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contato</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 w-5 h-5"></i>
+                            contato@berrylove.com
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 w-5 h-5"></i>
+                            (11) 98765-4321
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="mr-2 w-5 h-5"></i>
+                            São Paulo, Brasil
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 BerryLove Delights. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Vanta.js background
+        VANTA.NET({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1
+</body>
+</html>
